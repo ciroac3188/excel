@@ -1,0 +1,1 @@
+print("Python, VS Code, and GitHub are all set up!")
